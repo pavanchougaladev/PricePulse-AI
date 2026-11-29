@@ -6,7 +6,7 @@ PricePulse is an adaptive retail pricing engine that recommends, explains, and a
 
 It also includes an optional Streamlit console, reinforcement-learning agents, streaming integrations, and cloud deployment options.
 
-> **Disclaimer:** All data in this repository is synthetic. PricePulse is a portfolio/demo project, not a production pricing system.
+> **Disclaimer:** All data in this repository is synthetic. PricePulse is a demo project, not a production pricing system.
 
 ---
 
